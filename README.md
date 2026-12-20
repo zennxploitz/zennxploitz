@@ -35,6 +35,6 @@ control, and minimal proven impact.
 
 <div align="center">
 
-*Zenn [ The Realm Creator ]*
+*Zenn [ The Lammerz ]*
 
 </div>
